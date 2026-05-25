@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Báo cáo: Sử dụng AI có trách nhiệm và đạo đức trong học tập - Ngô Tuấn Minh - VJU">
+    <title>Báo Cáo: Đạo Đức AI & Sử Dụng Có Trách Nhiệm | Ngô Tuấn Minh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⚖️</span>
+                <span class="logo-text">AI<span class="accent">Ethics</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Trang chủ</a>
+                <a href="#policy" class="nav-link">Chính sách</a>
+                <a href="#task" class="nav-link">Thực hành</a>
+                <a href="#ethics" class="nav-link">Đạo đức</a>
+                <a href="#principles" class="nav-link">Nguyên tắc</a>
+                <a href="#infographic" class="nav-link">Infographic</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Khoa FATE — Trường Đại học Việt Nhật (VJU)
+            </div>
+            <h1 class="hero-title animate-fade-in-up">
+                Sử Dụng AI Có Trách Nhiệm &
+                <span class="gradient-text">Đạo Đức Học Thuật</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Tìm hiểu ranh giới giữa <em>hỗ trợ hợp lý</em> và <em>gian lận</em>. Xây dựng bộ nguyên tắc cá nhân để làm chủ AI trong môi trường học thuật chuyên nghiệp.
+            </p>
+            <div class="hero-meta animate-fade-in-up delay-2">
+                <div class="meta-item">
+                    <span class="meta-icon">👤</span>
+                    <div>
+                        <span class="meta-label">Sinh viên</span>
+                        <span class="meta-value">Ngô Tuấn Minh</span>
+                    </div>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-icon">🏫</span>
+                    <div>
+                        <span class="meta-label">Trường</span>
+                        <span class="meta-value">Đại học Việt Nhật (VJU)</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#policy" class="hero-cta animate-fade-in-up delay-3">
+                <span>Xem Báo Cáo</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+        <div class="hero-image animate-fade-in delay-2">
+            <img src="images/hero.png" alt="AI Ethics">
+            <div class="hero-image-glow"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Cuộn xuống</span>
+        </div>
+    </section>
+
+    <!-- Policy Section -->
+    <section class="section" id="policy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🏛️ Phần I</span>
+                <h2 class="section-title">Chính Sách Của Trường <span class="gradient-text">Đại Học Việt Nhật (VJU)</span></h2>
+                <p class="section-desc">Phân tích quy định về việc sử dụng Trí tuệ nhân tạo (AI) trong học tập và nghiên cứu.</p>
+            </div>
+            
+            <div class="policy-grid">
+                <div class="policy-image">
+                    <img src="images/policy.png" alt="University Policy">
+                </div>
+                <div class="policy-content">
+                    <div class="policy-card glass-card">
+                        <h3>1. Tóm tắt chính sách chung</h3>
+                        <p>Trường Đại học Việt Nhật (VJU) khuyến khích sinh viên tiếp cận và ứng dụng công nghệ mới. Tuy nhiên, việc sử dụng AI (như ChatGPT, Gemini) phải tuân thủ nghiêm ngặt nguyên tắc <strong>Liêm chính học thuật (Academic Integrity)</strong>. AI chỉ được xem là <em>công cụ hỗ trợ</em>, không được phép thay thế tư duy phản biện và khả năng sáng tạo độc lập của sinh viên.</p>
+                    </div>
+                    
+                    <div class="policy-card glass-card">
+                        <h3>2. Các điểm quy định cốt lõi</h3>
+                        <ul class="policy-list">
+                            <li><span class="icon">✅</span> <strong>Sử dụng hợp lệ:</strong> Brainstorm ý tưởng, tìm kiếm tài liệu tham khảo, dịch thuật, kiểm tra lỗi ngữ pháp và chính tả.</li>
+                            <li><span class="icon">❌</span> <strong>Hành vi vi phạm:</strong> Sao chép nguyên văn văn bản do AI tạo ra (Copy-paste) vào bài thi, tiểu luận, khóa luận mà không có sự chỉnh sửa hay trích dẫn.</li>
+                            <li><span class="icon">📝</span> <strong>Yêu cầu minh bạch:</strong> Bất kỳ sản phẩm học thuật nào có sự can thiệp đáng kể của AI đều phải được khai báo rõ ràng trong phần Tài liệu tham khảo hoặc Phương pháp nghiên cứu.</li>
+                        </ul>
+                    </div>
+
+                    <div class="policy-card glass-card">
+                        <h3>3. Nhận định cá nhân</h3>
+                        <p>Chính sách của VJU là một cách tiếp cận <strong>cởi mở và thực tế</strong>, khác với việc cấm đoán hoàn toàn ở một số trường khác. Chính sách này phản ánh đúng xu thế của thị trường lao động 4.0: đào tạo sinh viên biết "làm chủ" AI thay vì sợ hãi hay lạm dụng nó. Tuy nhiên, ranh giới giữa "hỗ trợ ý tưởng" và "đạo văn AI" đôi khi còn khá mờ nhạt, đòi hỏi sinh viên phải có nhận thức đạo đức rất vững vàng.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Task Execution Section -->
+    <section class="section section-dark" id="task">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">💻 Phần II</span>
+                <h2 class="section-title">Thực Hành Nhiệm Vụ <span class="gradient-text">Với Sự Hỗ Trợ Của AI</span></h2>
+                <p class="section-desc">Ghi lại quá trình sử dụng AI cho nhiệm vụ: <strong>Viết bài tiểu luận môn Kỹ năng mềm</strong>.</p>
+            </div>
+
+            <div class="task-showcase">
+                <div class="task-card glass-card">
+                    <div class="task-header">
+                        <span class="task-icon">🤖</span>
+                        <h3>Bước 1: Sử dụng Prompt (Lên dàn ý)</h3>
+                    </div>
+                    <div class="task-content">
+                        <div class="chat-bubble user">
+                            <strong>Prompt đã sử dụng:</strong> "Tôi đang viết một tiểu luận 2000 từ về chủ đề 'Kỹ năng quản lý thời gian cho sinh viên đại học thế kỷ 21'. Hãy đóng vai một giảng viên, giúp tôi lập một dàn ý chi tiết gồm 3 chương chính. Trong mỗi chương, hãy gợi ý các luận điểm nhỏ."
+                        </div>
+                        <div class="chat-bubble ai">
+                            <strong>Đầu ra của AI (Tóm tắt):</strong> <br>
+                            Chương 1: Tầm quan trọng của quản lý thời gian trong kỷ nguyên số.<br>
+                            Chương 2: Các "kẻ cắp thời gian" hiện đại (Mạng xã hội, FOMO...).<br>
+                            Chương 3: Phương pháp quản lý thời gian hiệu quả (Pomodoro, Ma trận Eisenhower...).
+                        </div>
+                    </div>
+                </div>
+
+                <div class="task-card glass-card">
+                    <div class="task-header">
+                        <span class="task-icon">✍️</span>
+                        <h3>Bước 2: Đánh giá và Chỉnh sửa</h3>
+                    </div>
+                    <div class="task-content">
+                        <div class="edit-box">
+                            <h4>Cách đánh giá và tích hợp:</h4>
+                            <p><strong>1. Đánh giá:</strong> Dàn ý AI đưa ra rất logic và bao quát. Tuy nhiên, nó thiếu tính thực tiễn cụ thể đối với sinh viên Việt Nam (ví dụ: làm thêm, tham gia CLB).</p>
+                            <p><strong>2. Chỉnh sửa:</strong> Tôi đã thêm luận điểm "Cân bằng giữa việc học trên lớp, hoạt động ngoại khóa và làm thêm" vào Chương 2. Tôi cũng thay thế "Ma trận Eisenhower" bằng ứng dụng thực tế của Notion và Google Calendar vào Chương 3.</p>
+                            <p><strong>3. Viết bài:</strong> Tôi <em>tự tay viết toàn bộ nội dung</em> dựa trên dàn ý đã tinh chỉnh, chỉ dùng AI để kiểm tra lỗi diễn đạt ở cuối.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="task-card glass-card">
+                    <div class="task-header">
+                        <span class="task-icon">📑</span>
+                        <h3>Bước 3: Trích dẫn minh bạch</h3>
+                    </div>
+                    <div class="task-content">
+                        <div class="citation-box">
+                            <h4>Cách trích dẫn trong tiểu luận:</h4>
+                            <code>
+                                <strong>Phụ lục / Lời cảm ơn:</strong> "Bài tiểu luận này được thực hiện với sự hỗ trợ của mô hình ngôn ngữ lớn ChatGPT (phiên bản 4.0) do OpenAI phát triển. AI được sử dụng thuần túy vào ngày 20/05/2026 với mục đích duy nhất là khởi tạo dàn ý và cấu trúc luận điểm (prompt: 'lập dàn ý chi tiết...'). Toàn bộ phần nghiên cứu tài liệu, phân tích dữ liệu và soạn thảo nội dung văn bản đều do tác giả độc lập thực hiện."
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethical Issues Section -->
+    <section class="section" id="ethics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">⚖️ Phần III</span>
+                <h2 class="section-title">Phân Tích Các Vấn Đề <span class="gradient-text">Đạo Đức Học Thuật</span></h2>
+                <p class="section-desc">Phân tích sâu sắc 3 khía cạnh đạo đức quan trọng nhất khi sử dụng AI.</p>
+            </div>
+
+            <div class="ethics-layout">
+                <div class="ethics-image-side">
+                    <img src="images/dilemma.png" alt="Ethical Dilemmas">
+                </div>
+                <div class="ethics-content-side">
+                    <!-- Issue 1 -->
+                    <div class="ethics-issue glass-card">
+                        <div class="issue-number">01</div>
+                        <div class="issue-text">
+                            <h3>Ranh giới: Hỗ trợ hợp lý vs. Gian lận học thuật</h3>
+                            <p><strong>Phân tích:</strong> Ranh giới này nằm ở mức độ "tự thân" của sản phẩm. Việc dùng AI để tóm tắt tài liệu 50 trang thành 5 trang để đọc hiểu nhanh là <em>hỗ trợ hợp lý</em>. Tuy nhiên, việc copy prompt "Hãy viết cho tôi bài luận 1000 từ về đề tài này" và nộp nguyên bản là <em>gian lận</em>. <strong>Tiêu chí phân định:</strong> Ai là tác giả của các suy nghĩ và lập luận? Nếu AI làm công việc tư duy thay sinh viên, đó là vi phạm liêm chính.</p>
+                        </div>
+                    </div>
+
+                    <!-- Issue 2 -->
+                    <div class="ethics-issue glass-card">
+                        <div class="issue-number">02</div>
+                        <div class="issue-text">
+                            <h3>Quyền sở hữu trí tuệ và Trích dẫn (Copyright & Citation)</h3>
+                            <p><strong>Phân tích:</strong> Các mô hình AI được huấn luyện trên hàng tỷ tài liệu có bản quyền. Khi AI trả về một đoạn văn, nó có thể vô tình đạo văn từ một nguồn mà không trích dẫn. Trách nhiệm thuộc về người sử dụng. Hơn nữa, việc không khai báo sử dụng AI là một dạng <em>đánh lừa người đọc (deception)</em> về năng lực thực sự của tác giả, gây bất công cho những sinh viên tự làm bài 100%.</p>
+                        </div>
+                    </div>
+
+                    <!-- Issue 3 -->
+                    <div class="ethics-issue glass-card">
+                        <div class="issue-number">03</div>
+                        <div class="issue-text">
+                            <h3>Tác động đến quá trình phát triển kỹ năng (De-skilling)</h3>
+                            <p><strong>Phân tích:</strong> Đây là vấn đề đạo đức dài hạn. Mục tiêu của việc viết tiểu luận không chỉ là nộp cho giáo viên, mà là rèn luyện <em>tư duy phản biện (critical thinking)</em> và <em>kỹ năng giải quyết vấn đề</em>. Sự lạm dụng AI sẽ làm thui chột não bộ, sinh viên trở nên ỷ lại, mất đi khả năng tự tổng hợp thông tin và bảo vệ quan điểm cá nhân. Về lâu dài, điều này tạo ra một thế hệ lao động thiếu năng lực thực chất.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Principles Section -->
+    <section class="section section-dark" id="principles">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🛡️ Phần IV</span>
+                <h2 class="section-title">Bộ Nguyên Tắc Cá Nhân: <span class="gradient-text">6 Nguyên Tắc Vàng</span></h2>
+                <p class="section-desc">Bộ quy tắc tự xây dựng để đảm bảo sử dụng AI có trách nhiệm, gắn kết trực tiếp với các vấn đề đạo đức đã phân tích.</p>
+            </div>
+
+            <div class="principles-grid">
+                <div class="principle-card glass-card">
+                    <div class="principle-icon">🧠</div>
+                    <h3>1. Tư duy đi trước, AI theo sau</h3>
+                    <p>Luôn tự mình suy nghĩ, lập dàn ý sơ bộ và định hình quan điểm cá nhân trước khi mở ứng dụng AI lên. AI dùng để <em>mở rộng</em> chứ không phải để <em>khởi tạo</em> tư duy.</p>
+                </div>
+                <div class="principle-card glass-card">
+                    <div class="principle-icon">🔍</div>
+                    <h3>2. Nguyên tắc "Trust, but Verify"</h3>
+                    <p>Không bao giờ tin tưởng tuyệt đối vào thông tin AI cung cấp. Luôn phải kiểm chứng chéo (cross-check) các số liệu, tên tác giả, sự kiện lịch sử bằng nguồn học thuật đáng tin cậy.</p>
+                </div>
+                <div class="principle-card glass-card">
+                    <div class="principle-icon">✍️</div>
+                    <h3>3. Quy tắc 80/20 trong soạn thảo</h3>
+                    <p>Sản phẩm cuối cùng phải chứa ít nhất 80% từ ngữ và lập luận do chính bản thân tự viết. AI tối đa chỉ đóng góp 20% ở khâu chỉnh sửa văn phong, ngữ pháp.</p>
+                </div>
+                <div class="principle-card glass-card">
+                    <div class="principle-icon">📢</div>
+                    <h3>4. Khai báo minh bạch (Transparency)</h3>
+                    <p>Luôn thêm phần "Tuyên bố sử dụng AI" ở cuối mọi bài tập nếu có dùng AI để hỗ trợ (dù chỉ là lập dàn ý), ghi rõ tên công cụ, prompt chính và phạm vi sử dụng.</p>
+                </div>
+                <div class="principle-card glass-card">
+                    <div class="principle-icon">🚫</div>
+                    <h3>5. Cấm vùng "Đạo văn AI"</h3>
+                    <p>Tuyệt đối không sử dụng lệnh "Hãy viết cho tôi bài..." hay copy nguyên đoạn văn bản của AI paste trực tiếp vào bài nộp. Mọi đầu ra của AI phải được viết lại bằng ngôn ngữ và tư duy của mình.</p>
+                </div>
+                <div class="principle-card glass-card">
+                    <div class="principle-icon">🌱</div>
+                    <h3>6. Ưu tiên sự phát triển cá nhân</h3>
+                    <p>Nếu một kỹ năng đang yếu (như từ vựng, ngữ pháp), sẽ cố gắng tự làm trước để rèn luyện, thay vì lập tức nhờ AI giải quyết hộ, nhằm ngăn chặn tình trạng thui chột kỹ năng (de-skilling).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infographic Section -->
+    <section class="section" id="infographic">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🎨 Phần V</span>
+                <h2 class="section-title">Infographic: <span class="gradient-text">AI Học Thuật</span></h2>
+                <p class="section-desc">Sơ đồ minh họa trực quan về quy trình sử dụng AI có trách nhiệm trong học tập.</p>
+            </div>
+
+            <!-- CSS Built Infographic to save Image Generation quota and show HTML/CSS skills -->
+            <div class="infographic-container glass-card">
+                <div class="info-header">
+                    <h2>QUY TRÌNH SỬ DỤNG AI CÓ TRÁCH NHIỆM</h2>
+                    <p>Hướng dẫn chuẩn cho sinh viên VJU</p>
+                </div>
+                
+                <div class="info-flow">
+                    <div class="info-step step-1">
+                        <div class="info-circle">1</div>
+                        <h4>Tư Duy Độc Lập</h4>
+                        <p>Xác định đề tài & tự lên ý tưởng cốt lõi</p>
+                    </div>
+                    
+                    <div class="info-arrow">➔</div>
+                    
+                    <div class="info-step step-2">
+                        <div class="info-circle">2</div>
+                        <h4>AI Hỗ Trợ</h4>
+                        <p>Dùng AI để tìm tài liệu, lập dàn ý, dịch thuật</p>
+                    </div>
+                    
+                    <div class="info-arrow">➔</div>
+                    
+                    <div class="info-step step-3">
+                        <div class="info-circle">3</div>
+                        <h4>Kiểm Chứng</h4>
+                        <p>Xác minh sự thật (Fact-check) mọi thông tin AI đưa ra</p>
+                    </div>
+                    
+                    <div class="info-arrow">➔</div>
+                    
+                    <div class="info-step step-4">
+                        <div class="info-circle">4</div>
+                        <h4>Tự Soạn Thảo</h4>
+                        <p>Viết bài bằng văn phong và lập luận của riêng mình</p>
+                    </div>
+                    
+                    <div class="info-arrow">➔</div>
+                    
+                    <div class="info-step step-5">
+                        <div class="info-circle">5</div>
+                        <h4>Khai Báo</h4>
+                        <p>Trích dẫn nguồn & minh bạch việc sử dụng AI</p>
+                    </div>
+                </div>
+
+                <div class="info-footer">
+                    <div class="info-rule do">
+                        <span class="emoji">✅</span> <strong>NÊN:</strong> Dùng AI làm người hướng dẫn, người phản biện, trợ lý ngôn ngữ.
+                    </div>
+                    <div class="info-rule dont">
+                        <span class="emoji">❌</span> <strong>KHÔNG NÊN:</strong> Copy-paste, nhờ AI suy nghĩ hộ, giấu giếm việc sử dụng AI.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚖️</span>
+                        <span class="logo-text">AI<span class="accent">Ethics</span></span>
+                    </div>
+                    <p>Báo cáo thực hiện bởi Ngô Tuấn Minh</p>
+                    <p>Khoa FATE — Trường Đại học Việt Nhật (VJU)</p>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Ngô Tuấn Minh | Trường Đại học Việt Nhật (VJU). Mọi quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Quay lại đầu trang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
